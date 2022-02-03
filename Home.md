@@ -1,0 +1,1 @@
+<h1>Pas de wiki</h1>
